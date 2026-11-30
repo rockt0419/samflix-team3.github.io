@@ -1,6 +1,6 @@
 # 🎬 SAMFLIX — Team 3 Movie & Drama Archive
 
-## 📁 폴더 구조
+## 📁 폴더 구조 (daya.js만 수정해주세요!)
 
 ```
 samflix/
