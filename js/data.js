@@ -64,7 +64,7 @@ const PICKS = [
   {
     title: "HOPE", type: "movie", member: "soonpyo",
     year: 2026, genre: "액션, 크리처", rating: 4.6,
-    poster: "", theme: "forest",
+    poster: "images/posters/hope.jpg", theme: "forest",
     oneLine: "고립된 마을 호포에서 정체불명 존재와의 사투",
     review: "고립된 마을에서 일어나는 기이한 일들의 원인을 찾고 없애려는 자들과 지키려는 자들의 싸움이다. 많은 사람들이 아니라고 외 쳐도 그 해석들을 곱씹어 보면 박수가 저절로 나오는 작품. 분명히 의문스러운 부분도 있지만, 웃음을 주는 장면들도 빠지지 않는다. 마베이요 운명을 바꿔라..",
     likes: ["나홍진 감독 특유의 긴장감과 연출력", "극한의 공포 상황에 배치된 유머", "성애: (마베이요를 본 후) 오빠 사랑해~!"],
@@ -76,7 +76,7 @@ const PICKS = [
 {
     title: "약한영웅 Class 1", type: "drama", member: "soonpyo", 
     year: 2022, genre: "액션, 성장, 학원", rating: 4.9,
-    poster: "", theme: "rain",
+    poster: "images/posters/약한영웅.jpg", theme: "rain",
     oneLine: "서툴고 여렸던 세 소년의 우정과 균열을 그린 처절한 성장 기록", 
     review: "공부밖에 모르던 모범생이 양아치와 대립하며 만난 두 친구들과의 우정을 그린 작품이다. 세 소년간의 끈끈한 우정과 찬란한 미래를 소개하지만 그사이에 일어나는 갈등과 균열로 인해 어긋나는 감정선을 보이며 시청자들에게 깊은 여운을 남긴다.",
     likes: ["두뇌와 사물을 활용한 액션", "우정과 균열을 다른 밀도 높은 서사", "수호: 잘 지냈냐? 내일은 학교오지? 내일보자"],
