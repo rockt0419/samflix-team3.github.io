@@ -105,7 +105,10 @@ const PICKS = [
     "두 주연 배우의 뛰어난 연기와 호흡"
   ],
 
-  comments: []
+  comments: [
+     { member: "minseok", text: "추천 감사합니다!" }
+     { member: "youngrok", text: "추천 감사합니다!" }
+  ]
 },
 {
   title: "체르노빌",
@@ -128,7 +131,10 @@ const PICKS = [
     "5부작이라는 짧은 분량과 높은 완성도"
   ],
 
-  comments: []
+  comments: [
+     { member: "minseok", text: "추천 감사합니다!" }
+     { member: "youngrok", text: "추천 감사합니다!" }
+  ]
 },
   {
     title: "회색 도시", type: "movie", member: "youngrok",
