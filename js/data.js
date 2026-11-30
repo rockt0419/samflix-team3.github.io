@@ -177,7 +177,7 @@ const PICKS = [
     "고마츠 나나의 매력과 애틋한 감정선"],
     comments: [
       { member: "sunpyo", text: "포스터부터 취향 저격이네요" },
-      { member: "jinwoo", text: "추천 감사합니다!" }
+      { member: "jinwoo", text: "남의 연애 보면서 울고 있는 내 인생이 더 슬프다." }
     ]
   }
 ];
