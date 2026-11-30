@@ -140,8 +140,8 @@ const PICKS = [
   ]
 },
   {
-    title: "회색 도시", type: "movie", member: "youngrok",
-    year: 2023, genre: "스릴러 · 범죄", rating: 4.8,
+    title: "드골", type: "movie", member: "youngrok",
+    year: 2026, genre: "전쟁 · 전기", rating: 4.8,
     poster: "", theme: "city",
     oneLine: "모두가 거짓말을 하는 도시에서 단 하나의 진실.",
     review: "예시 문구입니다. 실제 작품 정보로 바꿔주세요.",
