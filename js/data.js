@@ -106,7 +106,7 @@ const PICKS = [
   ],
 
   comments: [
-    { member: "minseok", text: "추천 감사합니다!" }
+    { member: "minseok", text: "추천 감사합니다!" },
     { member: "youngrok", text: "추천 감사합니다!" }
   ]
 },
@@ -132,7 +132,7 @@ const PICKS = [
   ],
 
   comments: [
-    { member: "minseok", text: "추천 감사합니다!" }
+    { member: "minseok", text: "추천 감사합니다!" },
     { member: "youngrok", text: "추천 감사합니다!" }
   ]
 },
